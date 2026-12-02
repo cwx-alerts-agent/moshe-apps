@@ -2,23 +2,18 @@
  "apps": {
   "com.betahunter.app": {
    "name": "Beta Hunter",
-   "versionName": "1.4.0",
-   "versionCode": 33,
-   "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.4.0.apk",
-   "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.4.0.apk",
-   "sha256": "eff2d59ee4ab8bb662832579a300389d358ff23edaedf6bc16ad57eb615e08f0",
-   "sizeBytes": 13998893,
+   "versionName": "1.5.0",
+   "versionCode": 34,
+   "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.5.0.apk",
+   "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.5.0.apk",
+   "sha256": "e214b56cb24bb7f36ff69fb7402d13dfc7a1fcc2772d631c12ec237555f72fae",
+   "sizeBytes": 14155737,
    "pageUrl": "https://moshe-apps.pages.dev/betahunter",
-   "notes": "Material 3 Expressive refresh",
+   "notes": "Material 3 Expressive account menu and title casing",
    "notesList": [
-    "Rebuilt on the latest Android 37 toolchain with Material 3 Expressive 1.5.0",
-    "Filters now use the real Material button group - they widen gently while pressed",
-    "The scan bar in the top card is now the same wavy bar as the update dialog",
-    "The search field is a proper Material search field, with a clear button once you type",
-    "The update card shows a morphing loader while checking for updates",
-    "Fixed: the pull-to-refresh ball no longer lingers during the scan - it disappears on release",
-    "Long-press the back and bell icons to see what they do",
-    "Watching screen now shows a 'checking' line while a scan runs after pull-to-refresh"
+    "The account menu is now a proper Material 3 Expressive menu: avatar header, rounded item tiles with icons",
+    "All headings and titles now use proper title casing",
+    "Now tracking the Material 3 Expressive 1.6.0 alpha line on the latest Android build tools"
    ],
    "publishedAt": "2026-12-02"
   }
