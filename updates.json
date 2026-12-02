@@ -2,19 +2,22 @@
  "apps": {
   "com.betahunter.app": {
    "name": "Beta Hunter",
-   "versionName": "1.3.7",
-   "versionCode": 32,
-   "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.3.7.apk",
-   "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.3.7.apk",
-   "sha256": "a87931c3faf08f153a5e11c2f3dc4cd5c3a23a5039b47023ae24656fb0d17665",
-   "sizeBytes": 13609562,
+   "versionName": "1.4.0",
+   "versionCode": 33,
+   "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.4.0.apk",
+   "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.4.0.apk",
+   "sha256": "720dec25efe7881e424985ffdc1bebd4521b39d2cf68c819036c65d618259725",
+   "sizeBytes": 13998893,
    "pageUrl": "https://moshe-apps.pages.dev/betahunter",
-   "notes": "The new update experience: icon, one-tap download, single-confirm install, What's new list.",
+   "notes": "Material 3 Expressive refresh",
    "notesList": [
-    "Update alerts now show the Beta Hunter icon.",
-    "Tap an update alert to go straight to the download, even when the app is already open.",
-    "Installing an update takes a single Android confirmation. The extra Open and Close screen is gone.",
-    "The update dialog gets a clean What's new list and the new download progress."
+    "Rebuilt on the latest Android 37 toolchain with Material 3 Expressive 1.5.0",
+    "Filters now use the real Material button group - they widen gently while pressed",
+    "The scan bar in the top card is now the same wavy bar as the update dialog",
+    "The search field is a proper Material search field, with a clear button once you type",
+    "The update card shows a morphing loader while checking for updates",
+    "Fixed: the pull-to-refresh ball no longer lingers during the scan - it disappears on release",
+    "Long-press the back and bell icons to see what they do"
    ],
    "publishedAt": "2026-12-02"
   }
