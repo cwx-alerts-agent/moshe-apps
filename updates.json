@@ -2,14 +2,14 @@
  "apps": {
   "com.betahunter.app": {
    "name": "Beta Hunter",
-   "versionName": "1.3.0",
-   "versionCode": 25,
-   "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.3.0.apk",
-   "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.3.0.apk",
-   "sha256": "9266335e0b827b56813158ab4da88032cdcfb968adf4193628e2e73295542aa6",
-   "sizeBytes": 11925230,
+   "versionName": "1.3.1",
+   "versionCode": 26,
+   "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.3.1.apk",
+   "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.3.1.apk",
+   "sha256": "08f3518b43f5c16520881dc2ba2ad63c069e81043599388505178e8ec9e3e4d7",
+   "sizeBytes": 11925226,
    "pageUrl": "https://moshe-apps.pages.dev/betahunter",
-   "notes": "In-app update checker",
+   "notes": "Test update - in-app updater check",
    "publishedAt": "2026-12-02"
   }
  }
