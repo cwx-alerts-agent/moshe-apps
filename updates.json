@@ -2,15 +2,16 @@
   "apps": {
     "com.betahunter.app": {
       "name": "Beta Hunter",
-      "versionName": "1.5.3",
-      "versionCode": 37,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.5.3.apk",
-      "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.5.3.apk",
-      "sha256": "fcbefcac04a4d99e1c6b95f25afb25f1bdee812859d9f0cb779e3bdabcc38d21",
-      "sizeBytes": 14155733,
+      "versionName": "1.5.4",
+      "versionCode": 38,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.5.4.apk",
+      "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.5.4.apk",
+      "sha256": "7b6b57ce2ddf3047c5eb6e7c13a57ed690a5e617356f27647abbc71840a38167",
+      "sizeBytes": 14155737,
       "pageUrl": "https://moshe-apps.pages.dev/betahunter",
-      "notes": "Background checks fixed and self-healing; clearer diagnostics",
+      "notes": "Fix background checks button; background checks fixed and self-healing",
       "notesList": [
+        "New Fix background checks button when the phone starts sleeping the hourly scans - one tap to allow background activity",
         "Fixed background checks stopping after an update; the app now also recovers them on launch",
         "Better diagnostics when a push check fails"
       ],
