@@ -2,18 +2,18 @@
   "apps": {
     "com.betahunter.app": {
       "name": "Beta Hunter",
-      "versionName": "1.5.4",
-      "versionCode": 38,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.5.4.apk",
-      "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.5.4.apk",
-      "sha256": "7b6b57ce2ddf3047c5eb6e7c13a57ed690a5e617356f27647abbc71840a38167",
-      "sizeBytes": 14155737,
+      "versionName": "1.5.5",
+      "versionCode": 39,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.5.5.apk",
+      "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.5.5.apk",
+      "sha256": "fd15f36abe931d72caa0f0299cbda2f7c8296ab81479b6f4a26b7103f0a15c52",
+      "sizeBytes": 14155733,
       "pageUrl": "https://moshe-apps.pages.dev/betahunter",
-      "notes": "Fix background checks button; background checks fixed and self-healing",
+      "notes": "Crash fix; Fix background checks button; self-healing background checks",
       "notesList": [
+        "Fixed a crash on app start that could hit after updating",
         "New Fix background checks button when the phone starts sleeping the hourly scans - one tap to allow background activity",
-        "Fixed background checks stopping after an update; the app now also recovers them on launch",
-        "Better diagnostics when a push check fails"
+        "Background checks now recover on launch; better diagnostics when a push check fails"
       ],
       "publishedAt": "2026-12-03"
     }
