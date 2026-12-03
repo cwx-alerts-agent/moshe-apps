@@ -2,18 +2,20 @@
  "apps": {
   "com.betahunter.app": {
    "name": "Beta Hunter",
-   "versionName": "1.5.1",
-   "versionCode": 35,
-   "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.5.1.apk",
-   "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.5.1.apk",
-   "sha256": "88cde8cfa3a9dcf28e5d772fcc9b8cb1fb39f6f1f5d14592de2a860fb190b726",
-   "sizeBytes": 14155733,
+   "versionName": "1.5.2",
+   "versionCode": 36,
+   "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.5.2.apk",
+   "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.5.2.apk",
+   "sha256": "55c20323d294b089cdd7c94cb33a75cd78d30066e2a2742ab604f12ccfcd39c0",
+   "sizeBytes": 14155737,
    "pageUrl": "https://moshe-apps.pages.dev/betahunter",
-   "notes": "The scan bar now only waves while a check is running - between checks the wavy fill creeps forward smoothly as the next check approaches, with no shimmer",
+   "notes": "More reliable background scans and update checks",
    "notesList": [
-    "The scan bar now only waves while a check is running - between checks the wavy fill creeps forward smoothly as the next check approaches, with no shimmer"
+    "Schedule now re-arms before each scan runs, so no failure can ever kill the chain again",
+    "A scan blocked from the foreground still runs in the background instead of silently skipping",
+    "Push-triggered update checks retry once before giving up"
    ],
-   "publishedAt": "2026-12-02"
+   "publishedAt": "2026-12-03"
   }
  }
 }
