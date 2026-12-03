@@ -2,18 +2,17 @@
   "apps": {
     "com.betahunter.app": {
       "name": "Beta Hunter",
-      "versionName": "1.5.6",
-      "versionCode": 40,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.5.6.apk",
-      "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.5.6.apk",
-      "sha256": "5a8a74d229f2e66b066ad30ba009a416b63fc44047a9cf4adf3abdc81326805e",
+      "versionName": "1.5.7",
+      "versionCode": 41,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.5.7.apk",
+      "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.5.7.apk",
+      "sha256": "267aee02177d27bb393982833c48dd8167b02488507c9b1b6d07288faf1aa90a",
       "sizeBytes": 14155761,
       "pageUrl": "https://moshe-apps.pages.dev/betahunter",
-      "notes": "Fix background checks button fixed; honest state when already allowed",
+      "notes": "Hourly background checks fixed for good",
       "notesList": [
-        "Fixed the Fix background checks button doing nothing when tapped",
-        "The warning now says when background activity is already allowed instead of asking again",
-        "Every battery-fix tap is recorded in diagnostics"
+        "Fixed hourly background checks never re-arming - scans now resume on schedule",
+        "The sleeping-checks warning now clears once scheduled scans run"
       ],
       "publishedAt": "2026-12-03"
     }
