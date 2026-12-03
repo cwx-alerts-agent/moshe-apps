@@ -1,0 +1,11 @@
+{
+  "versionCode": 7,
+  "versionName": "0.2.4",
+  "apkUrl": "https://moshe-apps.pages.dev/apks/Taam-0.2.4.apk",
+  "sha256": "0d7b251cd5b28773d6785b5c9a9924376092b6090a03817a42175dbf29079e29",
+  "releasedAt": "2026-12-03",
+  "notes": [
+    "The recipe list and app updates now come from our own site, so they keep working even when Tab is down",
+    "Nothing else changed - same recipes, same search"
+  ]
+}
