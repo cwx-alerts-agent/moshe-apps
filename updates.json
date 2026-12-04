@@ -31,15 +31,16 @@
     },
     "com.signalmeter.app": {
       "name": "Signal Meter",
-      "versionName": "1.1.3",
-      "versionCode": 8,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.1.3.apk",
-      "sha256": "9bfb12ea76f65c6d8ffe644f2bb8ab5a963c9ce44c11a1a958131a08130eac78",
-      "sizeBytes": 1951553,
+      "versionName": "1.1.5",
+      "versionCode": 10,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.1.5.apk",
+      "sha256": "2ca1be3acc941c04c62c0c4337aad6237612b8b60ca355d81eac661b3da6992d",
+      "sizeBytes": 2103522,
       "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
-      "notes": "Fixed the map not loading",
+      "notes": "Google Maps in the tower map; map zoom fix",
       "notesList": [
-        "Fixed the map not loading"
+        "Google Maps in the tower map, with satellite imagery and labels, zoom to building level",
+        "Fixed the map zoom, and satellite imagery now works even without Google"
       ],
       "publishedAt": "2026-12-04"
     }
