@@ -31,16 +31,17 @@
     },
     "com.signalmeter.app": {
       "name": "Signal Meter",
-      "versionName": "1.1.5",
-      "versionCode": 10,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.1.5.apk",
-      "sha256": "2ca1be3acc941c04c62c0c4337aad6237612b8b60ca355d81eac661b3da6992d",
+      "versionName": "1.1.6",
+      "versionCode": 11,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.1.6.apk",
+      "sha256": "2fd4e4984b8e8078f3b007006e6cfccae2631b2498922cfc19e3a94fa21cdfc5",
       "sizeBytes": 2103522,
       "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
-      "notes": "Google Maps in the tower map; map zoom fix",
+      "notes": "Map zoom and pan fixes; Center on tower and Try Google again buttons",
       "notesList": [
-        "Google Maps in the tower map, with satellite imagery and labels, zoom to building level",
-        "Fixed the map zoom, and satellite imagery now works even without Google"
+        "Fixed map zoom and pan, the map no longer re-centers while you move it",
+        "New Center on tower button",
+        "New Try Google again button, and the real error text if Google refuses the map"
       ],
       "publishedAt": "2026-12-04"
     }
