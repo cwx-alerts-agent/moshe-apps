@@ -31,17 +31,17 @@
     },
     "com.signalmeter.app": {
       "name": "Signal Meter",
-      "versionName": "1.0.3",
-      "versionCode": 4,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.0.3.apk",
-      "sha256": "e3ec89f34fbb6202c973563a5f654f9180348d99aaac6d89efcc9c682fe29748",
-      "sizeBytes": 1787713,
+      "versionName": "1.1.0",
+      "versionCode": 5,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.1.0.apk",
+      "sha256": "ca30dc8f121ee5274336a60602de09cff29c78643821f49bee5115f3fdd500d1",
+      "sizeBytes": 2055075,
       "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
-      "notes": "Optional color sensing for the status bar number",
+      "notes": "Tappable cards, history graphs and a tower map",
       "notesList": [
-        "Optional color sensing picks a black or white status bar number to match what is behind it",
-        "Much smaller download, about 1.7 MB",
-        "The status bar number keeps working without the notification"
+        "Tap any signal card for details",
+        "History graphs show how your signal changes over time",
+        "A map shows where the cell tower is"
       ],
       "publishedAt": "2026-12-04"
     }
