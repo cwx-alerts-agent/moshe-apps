@@ -14,6 +14,20 @@
         "Hourly background checks now rebuild on a clean schedule - the sleeping-checks warning clears once they run"
       ],
       "publishedAt": "2026-12-03"
+    },
+    "com.moshe.tgfast": {
+      "name": "Quick Chat",
+      "versionName": "0.5.1",
+      "versionCode": 119,
+      "apkUrl": "https://cwx-alerts-agent.github.io/moshe-apps/apks/QuickChat-0.5.1.apk",
+      "sha256": "f052b5016b010a56bf2859a0eac79b15914d07f8afe471a7be5c5ad540320b4b",
+      "sizeBytes": 48466751,
+      "notesList": [
+        "Fixed a crash in the admin permissions screen",
+        "Built-in updater: Quick Chat can now check for and install new versions",
+        "Test entry for the update flow"
+      ],
+      "publishedAt": "2026-12-04"
     }
   }
 }
