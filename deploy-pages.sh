@@ -7,7 +7,7 @@ REPO="$(cd "$(dirname "$0")" && pwd)"
 STAGE=/tmp/cfdeploy
 rm -rf "$STAGE"; mkdir -p "$STAGE"
 rsync -a --exclude=.git --exclude=deploy-pages.sh \
-  --exclude=apks/Lookout-2.0.6.apk --exclude=apks/Grab-0.2.7.apk --exclude=apks/QuickChat-0.4.4.apk --exclude=apks/QuickChat-0.5.0-test.apk \
+  --exclude=apks/Lookout-2.0.6.apk --exclude=apks/Grab-0.2.7.apk --exclude=apks/QuickChat-0.4.4.apk --exclude=apks/QuickChat-0.5.0-test.apk --exclude=apks/QuickChat-0.5.1.apk \
   "$REPO/" "$STAGE/"
 cd /downloads/site-work/cf
 export CLOUDFLARE_API_TOKEN=$(cat /home/sandbox/.vault/cloudflare-api-token-agent-7efc89/password)
