@@ -28,6 +28,22 @@
         "Test entry for the update flow"
       ],
       "publishedAt": "2026-12-04"
+    },
+    "com.signalmeter.app": {
+      "name": "Signal Meter",
+      "versionName": "1.0.3",
+      "versionCode": 4,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.0.3.apk",
+      "sha256": "e3ec89f34fbb6202c973563a5f654f9180348d99aaac6d89efcc9c682fe29748",
+      "sizeBytes": 1787713,
+      "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
+      "notes": "Optional color sensing for the status bar number",
+      "notesList": [
+        "Optional color sensing picks a black or white status bar number to match what is behind it",
+        "Much smaller download, about 1.7 MB",
+        "The status bar number keeps working without the notification"
+      ],
+      "publishedAt": "2026-12-04"
     }
   }
 }
