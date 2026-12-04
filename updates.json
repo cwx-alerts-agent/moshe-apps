@@ -31,16 +31,15 @@
     },
     "com.signalmeter.app": {
       "name": "Signal Meter",
-      "versionName": "1.1.2",
-      "versionCode": 7,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.1.2.apk",
-      "sha256": "968d3c4e1fc2941f78cc0e768e03fde3c15c1e8bbb108cbc904f5c340ba3a275",
-      "sizeBytes": 2470339,
+      "versionName": "1.1.3",
+      "versionCode": 8,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.1.3.apk",
+      "sha256": "9bfb12ea76f65c6d8ffe644f2bb8ab5a963c9ce44c11a1a958131a08130eac78",
+      "sizeBytes": 1951553,
       "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
-      "notes": "Fixes the Cell ID crash; background update notifications",
+      "notes": "Fixed the map not loading",
       "notesList": [
-        "Fixed the Cell ID crash",
-        "Background update notifications"
+        "Fixed the map not loading"
       ],
       "publishedAt": "2026-12-04"
     }
