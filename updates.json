@@ -31,19 +31,18 @@
     },
     "com.signalmeter.app": {
       "name": "Signal Meter",
-      "versionName": "1.1.6",
-      "versionCode": 11,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.1.6.apk",
-      "sha256": "2fd4e4984b8e8078f3b007006e6cfccae2631b2498922cfc19e3a94fa21cdfc5",
+      "versionName": "1.1.7",
+      "versionCode": 12,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.1.7.apk",
+      "sha256": "13b4d0c7aee764ba25b920ef5f603c4f6a643f03cec7b9e3da1dd65110ab22a8",
       "sizeBytes": 2103522,
       "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
-      "notes": "Map zoom and pan fixes; Center on tower and Try Google again buttons",
+      "notes": "Update checker now runs hourly, plus a check on every app open (at most every 10 minutes)",
       "notesList": [
-        "Fixed map zoom and pan, the map no longer re-centers while you move it",
-        "New Center on tower button",
-        "New Try Google again button, and the real error text if Google refuses the map"
+        "Update checks now run every hour instead of every 6 hours",
+        "Also checks for updates every time you open the app, at most once every 10 minutes"
       ],
-      "publishedAt": "2026-12-04"
+      "publishedAt": "2026-12-05"
     }
   }
 }
