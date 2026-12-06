@@ -34,22 +34,19 @@
     },
     "com.signalmeter.app": {
       "name": "Signal Meter",
-      "versionName": "1.2.0",
-      "versionCode": 13,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.2.0.apk",
-      "sha256": "98a359239bc98f230284f85fdd6c2936c82b23c752ec5162391e14ee1f1032b6",
-      "sizeBytes": 2402586,
+      "versionName": "1.2.1",
+      "versionCode": 14,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.2.1.apk",
+      "sha256": "ef4bae40d51568ed5941268e883067b11d282104afcffcc65b926fbf800f5447",
+      "sizeBytes": 2386202,
       "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
-      "notes": "New Speed tab with speed and streaming tests, history, Channel/Frequency/Stability cards, Log tab",
+      "notes": "Speed test accuracy fix, cleaner gauges, readable notification icon",
       "notesList": [
-        "New Speed tab: speed test on CoverageMap's servers (8 connections, 8 s, ping + jitter), wavy gauge with tapered needle, personal-best tick, rank labels, New record badge, carrier chip, server picker (Auto or choose), info sheets for every stat",
-        "Streaming test: simulated stream (sustained download, startup, buffer risk, 720p/1080p/4K verdicts). Not a real video",
-        "History: personal bests, run list, CSV export, compare vs your own average and best on the same carrier/network",
-        "M-Lab as an optional second engine in Settings (publishes results publicly, including IP)",
-        "Traffic safety: tests run only when tapped, sockets closed at the end, 15 s cooldown, no background or auto re-tests, self-check that no data flows after",
-        "Signal tab: Channel and Frequency cards, Stability card",
-        "New Log tab: signal lost/back and low-signal alerts, drop and handoff timeline, CSV export",
-        "Guide tab folded into each metric's detail screen"
+        "Fixed the regular speed test reading far too low: Auto now avoids the throttled CDN server, bigger buffers",
+        "Upload gauge holds its live and final value instead of jumping to zero",
+        "Wavy removed: clean half-circle gauge, big smooth video ring",
+        "Big number sits on a chip so the needle never covers it",
+        "Notification icon number is readable on light and dark"
       ],
       "publishedAt": "2026-12-06"
     }
