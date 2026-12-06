@@ -34,18 +34,22 @@
     },
     "com.signalmeter.app": {
       "name": "Signal Meter",
-      "versionName": "1.1.7",
-      "versionCode": 12,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.1.7.apk",
-      "sha256": "13b4d0c7aee764ba25b920ef5f603c4f6a643f03cec7b9e3da1dd65110ab22a8",
-      "sizeBytes": 2103522,
+      "versionName": "1.2.0",
+      "versionCode": 13,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.2.0.apk",
+      "sha256": "98a359239bc98f230284f85fdd6c2936c82b23c752ec5162391e14ee1f1032b6",
+      "sizeBytes": 2402586,
       "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
-      "notes": "Update checker now runs hourly, plus a check on every app open (at most every 10 minutes)",
+      "notes": "Speed tab with speed tests, history, channel and frequency, stability, Log tab",
       "notesList": [
-        "Update checks now run every hour instead of every 6 hours",
-        "Also checks for updates every time you open the app, at most once every 10 minutes"
+        "New Speed tab with two test engines and a streaming speed test",
+        "Speed test history, saved so you can compare runs",
+        "Shows your current channel and frequency band",
+        "New stability readout for your signal",
+        "New Log tab that records signal events",
+        "Traffic safety: speed tests are blocked while you are driving"
       ],
-      "publishedAt": "2026-12-05"
+      "publishedAt": "2026-12-06"
     }
   }
 }
