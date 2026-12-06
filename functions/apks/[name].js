@@ -5,8 +5,6 @@ const MIRROR = "https://cwx-alerts-agent.github.io/moshe-apps/apks/";
 const BIG = new Set([
   "Lookout-2.0.6.apk",
   "Grab-0.2.7.apk",
-  "QuickChat-0.4.4.apk",
-  "QuickChat-0.5.0-test.apk",
   "QuickChat-0.5.1.apk",
   "SignalMeter-1.0.0.apk",
   "SignalMeter-1.0.1.apk",

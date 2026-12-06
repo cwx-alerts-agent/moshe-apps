@@ -20,14 +20,17 @@
       "versionName": "0.5.1",
       "versionCode": 119,
       "apkUrl": "https://moshe-apps.pages.dev/apks/QuickChat-0.5.1.apk",
+      "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/QuickChat-0.5.1.apk",
       "sha256": "f052b5016b010a56bf2859a0eac79b15914d07f8afe471a7be5c5ad540320b4b",
       "sizeBytes": 48466751,
+      "pageUrl": "https://moshe-apps.pages.dev/quickchat",
       "notesList": [
-        "Fixed a crash in the admin permissions screen",
-        "Built-in updater: Quick Chat can now check for and install new versions",
-        "Test entry for the update flow"
+        "Rebuilt on Telegram 13.4.3 - every new Telegram feature, premium perks unlocked in-app",
+        "Full Material 3 Expressive redesign",
+        "Built-in updater: checks, downloads and installs new versions inside the app",
+        "Fixed a crash when opening a group's admin permissions"
       ],
-      "publishedAt": "2026-12-04"
+      "publishedAt": "2026-12-05"
     },
     "com.signalmeter.app": {
       "name": "Signal Meter",
