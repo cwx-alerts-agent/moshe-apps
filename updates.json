@@ -34,17 +34,18 @@
     },
     "com.signalmeter.app": {
       "name": "Signal Meter",
-      "versionName": "1.2.2",
-      "versionCode": 15,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.2.2.apk",
-      "sha256": "e24cede0dc496555e15df7fbc4d82dc4021f7a71104ae4d5e1f488cc286df144",
+      "versionName": "1.2.3",
+      "versionCode": 16,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.2.3.apk",
+      "sha256": "2bd16e6c6611d0b5e8f1f92786dcac34cda8dbd0dcdc04eb2f1b8646e1a847e7",
       "sizeBytes": 2386202,
       "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
-      "notes": "Steadier speed test, live upload speed, readable notification icon",
+      "notes": "Steady speed results, live-only upload, fixed gauge scale, notification icons as in 1.1.7",
       "notesList": [
-        "Steadier speed test: smoothed live number, smooth needle, fixed gauge scale",
-        "Upload shows live speed on the gauge and tile and holds the final value",
-        "Notification number icon redone as a solid disc with the number cut out, readable on light and dark"
+        "Speed results now report the steady speed, ignoring the slow-start ramp, so the final number matches what the needle reached",
+        "Upload starts from zero and shows only live upload",
+        "Gauge scale stays fixed for the whole test; network label stays steady during a run",
+        "Notification icons restored exactly as in 1.1.7"
       ],
       "publishedAt": "2026-12-06"
     }
