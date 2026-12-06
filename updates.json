@@ -40,14 +40,16 @@
       "sha256": "98a359239bc98f230284f85fdd6c2936c82b23c752ec5162391e14ee1f1032b6",
       "sizeBytes": 2402586,
       "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
-      "notes": "Speed tab with speed tests, history, channel and frequency, stability, Log tab",
+      "notes": "New Speed tab with speed and streaming tests, history, Channel/Frequency/Stability cards, Log tab",
       "notesList": [
-        "New Speed tab with two test engines and a streaming speed test",
-        "Speed test history, saved so you can compare runs",
-        "Shows your current channel and frequency band",
-        "New stability readout for your signal",
-        "New Log tab that records signal events",
-        "Traffic safety: speed tests are blocked while you are driving"
+        "New Speed tab: speed test on CoverageMap's servers (8 connections, 8 s, ping + jitter), wavy gauge with tapered needle, personal-best tick, rank labels, New record badge, carrier chip, server picker (Auto or choose), info sheets for every stat",
+        "Streaming test: simulated stream (sustained download, startup, buffer risk, 720p/1080p/4K verdicts). Not a real video",
+        "History: personal bests, run list, CSV export, compare vs your own average and best on the same carrier/network",
+        "M-Lab as an optional second engine in Settings (publishes results publicly, including IP)",
+        "Traffic safety: tests run only when tapped, sockets closed at the end, 15 s cooldown, no background or auto re-tests, self-check that no data flows after",
+        "Signal tab: Channel and Frequency cards, Stability card",
+        "New Log tab: signal lost/back and low-signal alerts, drop and handoff timeline, CSV export",
+        "Guide tab folded into each metric's detail screen"
       ],
       "publishedAt": "2026-12-06"
     }
