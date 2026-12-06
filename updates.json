@@ -34,19 +34,17 @@
     },
     "com.signalmeter.app": {
       "name": "Signal Meter",
-      "versionName": "1.2.1",
-      "versionCode": 14,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.2.1.apk",
-      "sha256": "ef4bae40d51568ed5941268e883067b11d282104afcffcc65b926fbf800f5447",
+      "versionName": "1.2.2",
+      "versionCode": 15,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.2.2.apk",
+      "sha256": "e24cede0dc496555e15df7fbc4d82dc4021f7a71104ae4d5e1f488cc286df144",
       "sizeBytes": 2386202,
       "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
-      "notes": "Speed test accuracy fix, cleaner gauges, readable notification icon",
+      "notes": "Steadier speed test, live upload speed, readable notification icon",
       "notesList": [
-        "Fixed the regular speed test reading far too low: Auto now avoids the throttled CDN server, bigger buffers",
-        "Upload gauge holds its live and final value instead of jumping to zero",
-        "Wavy removed: clean half-circle gauge, big smooth video ring",
-        "Big number sits on a chip so the needle never covers it",
-        "Notification icon number is readable on light and dark"
+        "Steadier speed test: smoothed live number, smooth needle, fixed gauge scale",
+        "Upload shows live speed on the gauge and tile and holds the final value",
+        "Notification number icon redone as a solid disc with the number cut out, readable on light and dark"
       ],
       "publishedAt": "2026-12-06"
     }
