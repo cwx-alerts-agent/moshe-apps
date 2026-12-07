@@ -2,18 +2,20 @@
   "apps": {
     "com.betahunter.app": {
       "name": "Beta Hunter",
-      "versionName": "1.5.8",
-      "versionCode": 42,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.5.8.apk",
-      "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.5.8.apk",
-      "sha256": "f9d7c33f0657a6ad0094b9938089cadf81861a25c65405d43b0efec383c1c8f6",
+      "versionName": "1.5.9",
+      "versionCode": 43,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/Beta-Hunter-1.5.9.apk",
+      "apkUrlMirror": "https://cwx-alerts-agent.github.io/moshe-apps/apks/Beta-Hunter-1.5.9.apk",
+      "sha256": "98ae66985c865ff5b3ff3b490e627f5efc9ef1b0b07a63e03bfb498e53d87e2c",
       "sizeBytes": 14155761,
       "pageUrl": "https://moshe-apps.pages.dev/betahunter",
-      "notes": "Clean rebuild of the hourly background checks",
+      "notes": "Cuts mobile data use by about 85%; skips a scan if one finished in the last 15 minutes",
       "notesList": [
-        "Hourly background checks now rebuild on a clean schedule - the sleeping-checks warning clears once they run"
+        "Cuts mobile data use by about 85%: Play pages are now downloaded compressed",
+        "Opening the app skips the scan if one finished in the last 15 minutes (Refresh still scans right away)",
+        "Joined-beta version checks run once a day; new beta openings are still checked hourly"
       ],
-      "publishedAt": "2026-12-03"
+      "publishedAt": "2026-12-06"
     },
     "com.moshe.tgfast": {
       "name": "Quick Chat",
