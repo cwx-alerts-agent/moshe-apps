@@ -34,18 +34,16 @@
     },
     "com.signalmeter.app": {
       "name": "Signal Meter",
-      "versionName": "1.2.3",
-      "versionCode": 16,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.2.3.apk",
-      "sha256": "2bd16e6c6611d0b5e8f1f92786dcac34cda8dbd0dcdc04eb2f1b8646e1a847e7",
-      "sizeBytes": 2386202,
+      "versionName": "1.2.4",
+      "versionCode": 17,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.2.4.apk",
+      "sha256": "8226270316d803f2da3ba11a1fe22ed204ba2da36668a237ae7ab65d286b570e",
+      "sizeBytes": 2402586,
       "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
-      "notes": "Steady speed results, live-only upload, fixed gauge scale, notification icons as in 1.1.7",
+      "notes": "Real M3E button group and server picker controls",
       "notesList": [
-        "Speed results now report the steady speed, ignoring the slow-start ramp, so the final number matches what the needle reached",
-        "Upload starts from zero and shows only live upload",
-        "Gauge scale stays fixed for the whole test; network label stays steady during a run",
-        "Notification icons restored exactly as in 1.1.7"
+        "Info sheet topics now use the real M3E connected button group",
+        "Server picker uses real M3E chip and radio buttons"
       ],
       "publishedAt": "2026-12-06"
     }
