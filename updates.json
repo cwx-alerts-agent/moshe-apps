@@ -36,18 +36,17 @@
     },
     "com.signalmeter.app": {
       "name": "Signal Meter",
-      "versionName": "1.2.4",
-      "versionCode": 17,
-      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.2.4.apk",
-      "sha256": "8226270316d803f2da3ba11a1fe22ed204ba2da36668a237ae7ab65d286b570e",
+      "versionName": "1.2.5",
+      "versionCode": 18,
+      "apkUrl": "https://moshe-apps.pages.dev/apks/SignalMeter-1.2.5.apk",
+      "sha256": "2404b4939c40345b3d3006c0c2ace046b3c5ebfb3159307eaa3fa6ffb1a13273",
       "sizeBytes": 2402586,
       "pageUrl": "https://moshe-apps.pages.dev/signalmeter",
-      "notes": "Real M3E button group and server picker controls",
+      "notes": "New: hide the floating number for 30 seconds from the notification or a Quick Settings tile, so permission pop-ups in Chrome and other apps can be tapped. The number comes back on its own.",
       "notesList": [
-        "Info sheet topics now use the real M3E connected button group",
-        "Server picker uses real M3E chip and radio buttons"
+        "New: hide the floating number for 30 seconds from the notification or a Quick Settings tile, so permission pop-ups in Chrome and other apps can be tapped. The number comes back on its own."
       ],
-      "publishedAt": "2026-12-06"
+      "publishedAt": "2026-12-10"
     }
   }
 }
