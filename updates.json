@@ -1,5 +1,21 @@
 {
   "apps": {
+    "com.cwx.weather": {
+      "name": "CWX Weather",
+      "versionCode": 63,
+      "versionName": "4.5.3",
+      "apkUrl": "https://moshe-apps.pages.dev/apks/CWX-Weather-4.5.3.apk",
+      "sha256": "d900398a1e5d5fed5e31edd6ba412e15dd535ca62805be78e9f7a9b81c5b27c4",
+      "sizeBytes": 4796137,
+      "pageUrl": "https://moshe-apps.pages.dev/cwx",
+      "notesList": [
+        "NWS alerts redesigned: a clean alerts list and detail screen in full Material 3, with the official alert boundary drawn over a real street map.",
+        "Copy Message uses the exact NWS wording: every alert message starts 'The NWS has issued...' with only the real alert details filled in.",
+        "Precipitation risk bar fixed: dry hours show as a gap, every segment lines up with its own hour, and the icons use the app's colored style.",
+        "Updates now check the app hub directly, so new versions are offered right in the app."
+      ],
+      "publishedAt": "2026-12-14"
+    },
     "com.betahunter.app": {
       "name": "Beta Hunter",
       "versionName": "1.5.9",
