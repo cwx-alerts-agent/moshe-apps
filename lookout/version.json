@@ -1,11 +1,13 @@
 {
-  "versionCode": 32,
-  "versionName": "2.0.8",
-  "apkUrl": "https://moshe-apps.pages.dev/lookout/Lookout-2.0.8.apk?src=app",
-  "sha256": "ebbc1e9da83b69820556305bf43770495b47a23cf2c7a48d09968f00e2376816",
+  "versionCode": 47,
+  "versionName": "2.0.9",
   "notes": [
-    "Camera data is up to date again: 5,616 cameras built into the app",
-    "Online camera and app updates now come from moshe-apps.pages.dev."
+    "The regular app is named Lookout again.",
+    "Camera Changes shows what the weekly update or Update button added and removed.",
+    "Opening Lookout checks whether the camera feed changed without applying it.",
+    "Adds support for instant app-update alerts once enabled. Periodic checks still work."
   ],
-  "releasedAt": "2026-12-14T14:08:33Z"
+  "apkUrl": "https://moshe-apps.pages.dev/lookout/Lookout-2.0.9.apk?src=app",
+  "sha256": "1743b2782b3ca68200bbbc894f5d2c2fa08c399b62eeb4c8ac77fa3cac81b877",
+  "releasedAt": "2026-12-15T06:56:11Z"
 }
