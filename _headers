@@ -2,3 +2,9 @@
   Cache-Control: no-cache
 /taam/version.json
   Cache-Control: no-cache
+/lookout/version.json
+  Cache-Control: no-cache
+/lookout/cameras.json
+  Cache-Control: no-cache
+/lookout/cameras.json.sha256
+  Cache-Control: no-cache

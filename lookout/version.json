@@ -1,0 +1,11 @@
+{
+  "versionCode": 32,
+  "versionName": "2.0.8",
+  "apkUrl": "https://moshe-apps.pages.dev/lookout/Lookout-2.0.8.apk?src=app",
+  "sha256": "ebbc1e9da83b69820556305bf43770495b47a23cf2c7a48d09968f00e2376816",
+  "notes": [
+    "Camera data is up to date again: 5,616 cameras built into the app",
+    "Online camera and app updates now come from moshe-apps.pages.dev."
+  ],
+  "releasedAt": "2026-12-14T14:08:33Z"
+}
